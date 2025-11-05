@@ -1,0 +1,10 @@
+END USER LICENSE AGREEMENT (EULA)
+
+By installing or using this software, you agree:
+
+1. Software provided "as-is" tanpa garansi
+2. Developer tidak bertanggung jawab atas kerusakan sistem
+3. Pengguna wajib melakukan backup sebelum optimasi
+4. Modifikasi & rebranding tanpa izin dilarang
+
+© 2025 Handi — All Rights Reserved

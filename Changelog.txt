@@ -1,0 +1,8 @@
+Handi VPS Optimizer Pro - Ultimate Edition
+
+Version 2025.2.1 — Initial Public Release
+✔ Added GUI Edition
+✔ Added RAM Diagnosis Wizard
+✔ Service optimizer improvements
+✔ Windows 10/11 & Server optimization mode
+✔ Restore Point & Auto Restart options

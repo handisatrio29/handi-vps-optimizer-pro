@@ -1,0 +1,19 @@
+LICENSE AGREEMENT — FREEWARE
+
+This software is free to use for personal and commercial environments,
+but redistribution for profit is NOT allowed without permission.
+
+Copyright © 2025 Handi
+All Rights Reserved.
+
+You MAY:
+✔ Install and use for free
+✔ Share original installer file
+✔ Use on VPS or Laptop
+
+You MAY NOT:
+✘ Modify the executable or source code
+✘ Sell the software without written permission
+✘ Claim ownership of the software
+
+By installing, you accept this license terms.
